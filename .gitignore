@@ -1,0 +1,11 @@
+.env
+output/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+fonts/*.ttf
+fonts/*.ttc
+input/*.png
+input/*.jpg
